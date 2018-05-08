@@ -9,6 +9,6 @@ Hanger51 is a web application for storing assets (images and files) via a HTTP(S
 - [Backends](backends)
 
 ## API
-- [Introduction](api/introduction)
-- [Assets](api/assets)
-- [Variations](api/variations)
+- [Introduction](api-introduction)
+- [Assets](api-assets)
+- [Variations](api-variations)
