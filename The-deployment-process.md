@@ -11,7 +11,6 @@ There are typically 4 environments in which the application will run:
 
 - **Local** - An environment used when the application is run on a developer's own machine for development.
 - **Production (prod)** - A production (live) server environment where clients use the application.
-- **Development (dev)** - A development server environment where the application can be tested in an environment (for all intents and purposes) identical to production.
 - **Testing** - An environment used to run tests against the application either on a local machine or on a remote server (e.g using a GitLab-ci runner). *Note: the testing environment cannot be deployed to or managed with fab, it is managed by the test runner `py.test` in this case.*
 
 ---
